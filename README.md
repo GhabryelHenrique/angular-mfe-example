@@ -41,7 +41,7 @@ npm install -g @angular/cli
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/angular-mfe-example.git
+git clone https://github.com/GhabryelHenrique/angular-mfe-example.git
 cd angular-mfe-example
 ```
 
@@ -351,7 +351,7 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 Seu Nome - [@seu-twitter](https://twitter.com/seu-twitter)
 
-Link do Projeto: [https://github.com/seu-usuario/angular-mfe-example](https://github.com/seu-usuario/angular-mfe-example)
+Link do Projeto: [https://github.com/GhabryelHenrique/angular-mfe-example](https://github.com/GhabryelHenrique/angular-mfe-example)
 
 ## 🙏 Agradecimentos
 
@@ -361,7 +361,7 @@ Link do Projeto: [https://github.com/seu-usuario/angular-mfe-example](https://gi
 
 ## 📖 Recursos Adicionais
 
-- [Artigo no Dev.to](https://dev.to/seu-usuario/micro-frontends-angular-module-federation)
+- [Artigo no Dev.to](https://dev.to/GhabryelHenrique/micro-frontends-angular-module-federation)
 - [Module Federation Docs](https://webpack.js.org/concepts/module-federation/)
 - [Angular Architecture Guide](https://angular.io/guide/architecture)
 

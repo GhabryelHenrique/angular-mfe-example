@@ -8,7 +8,7 @@ Obrigado por considerar contribuir com este projeto! 🎉
 
 Se você encontrou um bug, por favor:
 
-1. Verifique se o bug já não foi reportado nas [Issues](https://github.com/seu-usuario/angular-mfe-example/issues)
+1. Verifique se o bug já não foi reportado nas [Issues](https://github.com/GhabryelHenrique/angular-mfe-example/issues)
 2. Crie uma nova issue com:
    - Descrição clara do problema
    - Passos para reproduzir
@@ -31,7 +31,7 @@ Para sugerir novas funcionalidades:
 
 2. **Clone seu fork**
    ```bash
-   git clone https://github.com/seu-usuario/angular-mfe-example.git
+   git clone https://github.com/GhabryelHenrique/angular-mfe-example.git
    cd angular-mfe-example
    ```
 
